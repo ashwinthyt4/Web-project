@@ -3,66 +3,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio</title>
+  <title>Calculator</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <nav>
-      <div class="logo">Ashwin</div>
-      <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+  <div class="calculator">
+    <div class="display" id="display">0</div>
 
-  <main>
-    <section id="about" class="section">
-      <h1>Hi, I'm Ashwin</h1>
-      <p>I am an Information Technology student at Prathyusha Engineering College. I enjoy building web applications and learning new technologies.</p>
-    </section>
+    <div class="buttons">
+      <button class="btn func" data-action="clear">C</button>
+      <button class="btn func" data-action="sign">±</button>
+      <button class="btn func" data-action="percent">%</button>
+      <button class="btn op" data-op="/">÷</button>
 
-    <section id="projects" class="section">
-      <h2>My Projects</h2>
-      <div class="projects-grid">
-        <div class="card">
-          <h3>Calculator App</h3>
-          <p>A browser calculator built with HTML, CSS, and JavaScript.</p>
-        </div>
-        <div class="card">
-          <h3>To-Do List</h3>
-          <p>Add, complete, and delete tasks. Data is saved in the browser.</p>
-        </div>
-        <div class="card">
-          <h3>Weather App</h3>
-          <p>Shows live weather data fetched from a public API.</p>
-        </div>
-      </div>
-    </section>
+      <button class="btn" data-digit="7">7</button>
+      <button class="btn" data-digit="8">8</button>
+      <button class="btn" data-digit="9">9</button>
+      <button class="btn op" data-op="*">×</button>
 
-    <section id="contact" class="section">
-      <h2>Contact Me</h2>
-      <form id="contactForm">
-        <label for="name">Name</label>
-        <input type="text" id="name" required>
+      <button class="btn" data-digit="4">4</button>
+      <button class="btn" data-digit="5">5</button>
+      <button class="btn" data-digit="6">6</button>
+      <button class="btn op" data-op="-">−</button>
 
-        <label for="email">Email</label>
-        <input type="email" id="email" required>
+      <button class="btn" data-digit="1">1</button>
+      <button class="btn" data-digit="2">2</button>
+      <button class="btn" data-digit="3">3</button>
+      <button class="btn op" data-op="+">+</button>
 
-        <label for="message">Message</label>
-        <textarea id="message" rows="4" required></textarea>
-
-        <button type="submit">Send</button>
-      </form>
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 Ashwin. All rights reserved.</p>
-  </footer>
+      <button class="btn zero" data-digit="0">0</button>
+      <button class="btn" data-action="decimal">.</button>
+      <button class="btn op" data-action="equals">=</button>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
